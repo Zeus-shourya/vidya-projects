@@ -1,0 +1,56 @@
+<!--page {
+  "path": "areas-we-serve/",
+  "kind": "areas",
+  "crumb": "Areas we serve",
+  "title": "Areas We Serve | Construction in Sonipat District",
+  "description": "Vidya Projects builds across Sonipat district: Sonipat city, Kundli, Rai, Murthal, Barhi, Kharkhoda, Gohana and Ganaur. Homes, factories, roads and more.",
+  "ogHeadline": "Building across <em>Sonipat district</em>",
+  "faqTitle": "Questions about locations",
+  "faq": [
+    ["Do you work outside Sonipat city?", "Yes. We build across Sonipat district, including Kundli, Rai, Murthal, Barhi, Kharkhoda, Gohana and Ganaur. For larger projects we also consider sites beyond the district."],
+    ["Is there a charge for a site visit outside the city?", "A first site visit within Sonipat district is free. Message us your plot location on WhatsApp and we will fix a time."]
+  ]
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    {{crumbs}}
+    <div class="ph-grid">
+      <div>
+        <p class="eyebrow">Where we build</p>
+        <h1>Construction company for all of Sonipat district</h1>
+        <p class="lead">From our base on Murthal Road, we build homes, commercial buildings, factories and roads in Sonipat city and across the district, from the Delhi border at Kundli to Gohana and Ganaur.</p>
+        <div class="btn-row">
+          <a class="btn btn--sun btn--lg" href="{{root}}contact/#estimate">Get a free estimate {{icon:arrow}}</a>
+          <a class="btn btn--ghost btn--lg" href="{{wamsg:Hi Vidya Projects! My plot is in ____. Do you take projects there?}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon:wa}} Check your location</a>
+        </div>
+      </div>
+      <div class="ph-art hue-2"><img src="{{root}}assets/img/art/infrastructure.svg" alt="Illustration of road construction, representing Vidya Projects' work across Sonipat district" width="400" height="300" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="ar-title">
+  <div class="wrap">
+    <div class="section-head section-head--left"><p class="eyebrow">Locations</p><h2 id="ar-title">Areas we serve in Sonipat district</h2></div>
+    <div class="area-grid">
+      {{areas-cards}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--sky" aria-labelledby="map-title">
+  <div class="wrap split">
+    <div class="rv">
+      <p class="eyebrow">Our base</p>
+      <h2 id="map-title">Find us on Murthal Road, Sonipat</h2>
+      <p class="lead"><b>{{address-label}}:</b><br>{{address-lines}}</p>
+      <div class="btn-row">
+        <a class="btn btn--ink" href="{{gmaps}}" target="_blank" rel="noopener">{{icon:pin}} Open in Google Maps</a>
+      </div>
+    </div>
+    <div class="rv" style="--d:.1s">{{mapembed}}</div>
+  </div>
+</section>
+
+{{faq}}
+{{cta}}

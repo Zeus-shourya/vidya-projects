@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <g transform="translate(330 58)"><polygon fill="#FFE68F" points="0,-34 4.6,-23 13,-31.4 13.1,-19.6 24,-24 19.6,-13.1 31.4,-13 23,-4.6 34,0 23,4.6 31.4,13 19.6,13.1 24,24 13.1,19.6 13,31.4 4.6,23 0,34 -4.6,23 -13,31.4 -13.1,19.6 -24,24 -19.6,13.1 -31.4,13 -23,4.6 -34,0 -23,-4.6 -31.4,-13 -19.6,-13.1 -24,-24 -13.1,-19.6 -13,-31.4 -4.6,-23"/><circle r="17" fill="#FFC629"/></g>
+  <path d="M40 72c0-7 6-12 13-12 2-7 9-11 17-10 6-6 16-5 21 1 8 0 14 6 14 13 5 1 9 5 9 10H36c-2-1 0-2 4-2z" fill="#fff" opacity=".9"/>
+  <!-- earth -->
+  <path d="M0 214c60-10 120-14 200-12s150 8 200 14v84H0z" fill="#F3D9B1"/>
+  <path d="M0 232c70-8 140-10 210-8 70 2 130 8 190 14v62H0z" fill="#E7C08A"/>
+  <path d="M20 214c20-14 44-22 70-20 14 1 24 8 30 18z" fill="#D9A867"/>
+  <!-- excavator -->
+  <rect x="110" y="196" width="78" height="14" rx="7" fill="#3A3F6E"/>
+  <circle cx="122" cy="203" r="5" fill="#6B7598"/><circle cx="149" cy="203" r="5" fill="#6B7598"/><circle cx="176" cy="203" r="5" fill="#6B7598"/>
+  <rect x="120" y="170" width="62" height="26" rx="4" fill="#FFC629"/>
+  <rect x="150" y="148" width="30" height="26" rx="3" fill="#FFB400"/>
+  <rect x="156" y="153" width="18" height="13" rx="2" fill="#8EC5FF"/>
+  <path d="M136 172 104 132 70 160" stroke="#FFB400" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70 160l-14 4 4 16 18-4z" fill="#3A3F6E"/>
+  <!-- tipper -->
+  <path d="M232 168h86l6 10v26h-92z" fill="#E5323B"/>
+  <path d="M236 166l-6-16h88l4 16z" fill="#C9252D"/>
+  <path d="M240 154h76" stroke="#D9A867" stroke-width="6" stroke-linecap="round"/>
+  <path d="M324 176h24l14 16v12h-38z" fill="#2B2E96"/>
+  <rect x="330" y="180" width="16" height="10" rx="1" fill="#8EC5FF"/>
+  <circle cx="252" cy="206" r="10" fill="#151946"/><circle cx="292" cy="206" r="10" fill="#151946"/><circle cx="346" cy="206" r="10" fill="#151946"/>
+  <circle cx="252" cy="206" r="4" fill="#C9D6F3"/><circle cx="292" cy="206" r="4" fill="#C9D6F3"/><circle cx="346" cy="206" r="4" fill="#C9D6F3"/>
+  <!-- cones -->
+  <path d="M200 216l6-18 6 18z" fill="#FF7A1A"/><path d="M202.5 209h7" stroke="#fff" stroke-width="2"/>
+  <path d="M376 220l6-18 6 18z" fill="#FF7A1A"/><path d="M378.5 213h7" stroke="#fff" stroke-width="2"/>
+  <!-- new road -->
+  <path d="M0 280c120-4 250-12 330-26 30-5 52-13 70-22v28c-26 16-70 26-138 32-90 8-180 10-262 10z" fill="#2B2E96"/>
+  <path d="M14 287c120-4 240-11 318-24 28-5 50-12 68-20" fill="none" stroke="#FFC629" stroke-width="3" stroke-dasharray="14 11" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,54 @@
+<!--page {
+  "path": "services/",
+  "kind": "services",
+  "crumb": "Services",
+  "priority": "0.9",
+  "title": "Construction Services in Sonipat | Vidya Projects",
+  "description": "House construction, commercial buildings, factories and warehouses, roads and civil works, and turnkey projects in Sonipat by Vidya Projects Pvt. Ltd.",
+  "faqTitle": "Questions about our services",
+  "faq": [
+    ["Which areas do you work in?", "We work across Sonipat district: Sonipat city and its sectors, Kundli, Rai, Murthal, Barhi, Kharkhoda, Gohana and Ganaur. For larger projects we also travel beyond the district. Ask us on WhatsApp with your plot location."],
+    ["Do you only build, or do you design too?", "Both. We can work from your architect's drawings, or prepare and coordinate the architectural and structural drawings ourselves as part of a turnkey contract."],
+    ["Is the estimate really free?", "Yes. Talking to us, a site visit within Sonipat and a first estimate cost you nothing and do not commit you to anything."]
+  ]
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    {{crumbs}}
+    <div class="ph-grid">
+      <div>
+        <p class="eyebrow">Our services</p>
+        <h1>Construction services in Sonipat</h1>
+        <p class="lead">Five ways we build for Sonipat: homes, commercial buildings, factories and warehouses, civil and infrastructure works, and complete turnkey projects. One registered company, one accountable team.</p>
+        <div class="btn-row">
+          <a class="btn btn--sun btn--lg" href="#estimate">Get a free estimate {{icon:arrow}}</a>
+          <a class="btn btn--ghost btn--lg" href="{{wa}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon:wa}} WhatsApp us</a>
+        </div>
+      </div>
+      <div class="ph-art hue-1"><img src="{{root}}assets/img/art/commercial.svg" alt="Illustration of a commercial building with shops, built by a Sonipat construction company" width="400" height="300" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="all-title">
+  <div class="wrap">
+    <h2 id="all-title" class="sr-only">All construction services</h2>
+    <div class="svc-grid">
+      {{services-cards}}
+    </div>
+  </div>
+</section>
+
+<section class="section section--sky" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">How we work</p>
+      <h2 id="how-title">The same clear process on every project</h2>
+    </div>
+    {{part:process}}
+  </div>
+</section>
+
+{{faq}}
+
+{{part:estimate}}

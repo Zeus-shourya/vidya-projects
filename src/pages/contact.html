@@ -1,0 +1,40 @@
+<!--page {
+  "path": "contact/",
+  "kind": "contact",
+  "crumb": "Contact",
+  "title": "Contact Vidya Projects | Free Construction Estimate",
+  "description": "Contact Vidya Projects Pvt. Ltd., construction company in Sonipat. Call, WhatsApp or send your plot details for a free, itemised construction estimate.",
+  "ogHeadline": "Get a free <em>construction estimate</em>",
+  "ogKicker": "Contact Vidya Projects"
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    {{crumbs}}
+    <p class="eyebrow">Contact us</p>
+    <h1>Let's build something that lasts</h1>
+    <p class="lead">Call, WhatsApp or send us your plot details below. We'll understand what you want to build and send you a clear, itemised estimate, free and with no obligation.</p>
+  </div>
+</section>
+
+<section class="section section--tight" id="estimate" aria-labelledby="form-title">
+  <div class="wrap lead-grid">
+    <div>
+      <h2 id="form-title" class="sr-only">Contact details and enquiry form</h2>
+      <div class="contact-cards">
+        <a class="c-card" href="tel:{{tel}}" data-track="call"><span class="ic-tile">{{icon:phone}}</span><span><small>Call us</small><b>+91 {{phone}}</b></span></a>
+        <a class="c-card c-card--wa" href="{{wa}}" target="_blank" rel="noopener" data-track="whatsapp"><span class="ic-tile">{{icon:wa}}</span><span><small>WhatsApp</small><b>Chat with us now</b></span></a>
+        <a class="c-card" href="{{gmaps}}" target="_blank" rel="noopener"><span class="ic-tile ic-tile--blue">{{icon:star}}</span><span><small>Google</small><b>{{google-rating}} stars &middot; {{google-reviews}} reviews</b></span></a>
+        <div class="c-card"><span class="ic-tile ic-tile--blue">{{icon:pin}}</span><span><small>{{address-label}}</small><b style="font-size:.95rem;font-weight:600">{{address-lines}}</b></span></div>
+      </div>
+      <ol class="next-steps">
+        <li><span><b>We talk</b>We reply on WhatsApp or call you to understand your plot and plans.</span></li>
+        <li><span><b>We visit &amp; estimate</b>We check the site and send a written, itemised estimate.</span></li>
+        <li><span><b>You decide</b>No pressure. Start when you are ready, with a clear schedule.</span></li>
+      </ol>
+      {{mapembed}}
+    </div>
+    <div>
+      {{lead-form}}
+    </div>
+  </div>
+</section>

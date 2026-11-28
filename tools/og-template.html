@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&family=Unbounded:wght@600;700&display=block">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: "Plus Jakarta Sans", sans-serif; background: linear-gradient(180deg, #DCEAFF 0%, #EEF5FF 50%, #FFF3CF 100%); position: relative; }
+  .grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(43,46,150,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(43,46,150,.07) 1px, transparent 1px); background-size: 44px 44px; }
+  .glow { position: absolute; right: -120px; top: -160px; width: 720px; height: 720px; background: radial-gradient(circle, rgba(255,214,80,.55), transparent 62%); }
+  .copy { position: absolute; left: 64px; top: 56px; width: 600px; }
+  .logo { display: inline-block; background: #fff; border-radius: 22px; padding: 14px 20px; box-shadow: 0 16px 34px -18px rgba(43,46,150,.45); }
+  .logo img { height: 92px; display: block; }
+  .kicker { margin: 36px 0 14px; font-weight: 700; font-size: 22px; letter-spacing: .14em; text-transform: uppercase; color: #E5323B; display: flex; align-items: center; gap: 12px; }
+  .kicker::before { content: ""; width: 36px; height: 4px; border-radius: 4px; background: linear-gradient(90deg, #E5323B, #FFC629); }
+  h1 { margin: 0; font-family: "Unbounded", sans-serif; font-weight: 700; font-size: 52px; line-height: 1.12; letter-spacing: -.02em; color: #151946; }
+  h1 em { font-style: normal; color: #2B2E96; background: linear-gradient(transparent 62%, #FFC629 62%); }
+  .art { position: absolute; right: -10px; bottom: -6px; width: 600px; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 64px; background: linear-gradient(90deg, #14175A, #2B2E96); color: #fff; display: flex; align-items: center; padding: 0 64px; font-weight: 700; font-size: 22px; gap: 14px; }
+  .bar span { color: #FFC629; }
+  .dash { position: absolute; left: 0; right: 0; bottom: 30px; height: 4px; background: repeating-linear-gradient(90deg, #FFC629 0 26px, transparent 26px 46px); opacity: .9; }
+</style></head>
+<body>
+  <div class="grid"></div><div class="glow"></div>
+  <div class="art">{{hero-art}}</div>
+  <div class="copy">
+    <div class="logo"><img src="{{assets}}/img/logo.png" alt=""></div>
+    <p class="kicker">{{kicker}}</p>
+    <h1>{{headline}}</h1>
+  </div>
+  <div class="bar">Vidya Projects Pvt. Ltd. <span>&#9679;</span> Sonipat, Haryana</div>
+</body></html>

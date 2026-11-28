@@ -1,0 +1,43 @@
+<header class="hdr" id="top">
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <p>{{icon:pin}}<span>Construction company in Sonipat, Haryana &middot; Since {{founded}}</span></p>
+      <p class="topbar-r">
+        <a href="{{gmaps}}" target="_blank" rel="noopener">{{icon:star}}<span>{{google-rating}} on Google</span></a>
+        <a href="{{wa}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon:wa}}<span>WhatsApp</span></a>
+      </p>
+    </div>
+  </div>
+  <div class="wrap hdr-in">
+    <a class="brand" href="{{root}}" aria-label="Vidya Projects Pvt. Ltd. - home">
+      <picture><source srcset="{{root}}assets/img/logo-h.webp" type="image/webp"><img src="{{root}}assets/img/logo-h.png" alt="Vidya - Where Tomorrow Shines" width="340" height="221"></picture>
+      <span class="brand-txt"><b>Projects</b><small>Pvt. Ltd.</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a class="nav-link" href="{{root}}projects/"{{cur:projects/}}>Projects</a>
+      <div class="dd">
+        <button class="nav-link dd-btn" type="button" aria-expanded="false" aria-controls="dd-services">Services {{icon:chev-d}}</button>
+        <div class="dd-menu" id="dd-services">
+          {{services-menu}}
+          <a class="dd-all" href="{{root}}services/"{{cur:services/}}>All construction services {{icon:arrow}}</a>
+        </div>
+      </div>
+      <a class="nav-link" href="{{root}}construction-cost-sonipat/"{{cur:construction-cost-sonipat/}}>Cost estimator</a>
+      <a class="nav-link" href="{{root}}about/"{{cur:about/}}>About</a>
+      <a class="nav-link" href="{{root}}areas-we-serve/"{{cur:areas-we-serve/}}>Areas</a>
+      <a class="nav-link" href="{{root}}contact/"{{cur:contact/}}>Contact</a>
+      <div class="nav-mobile-cta">
+        <a class="btn btn--sun btn--block" href="{{root}}contact/#estimate">{{icon:calc}} Get a free estimate</a>
+        <a class="btn btn--ghost btn--block" href="tel:{{tel}}" data-track="call">{{icon:phone}} Call +91 {{phone}}</a>
+      </div>
+    </nav>
+    <div class="hdr-cta">
+      <a class="hdr-call" href="tel:{{tel}}" data-track="call">
+        <span class="hdr-call-ic">{{icon:phone}}</span>
+        <span><small>Call us</small><b>+91 {{phone}}</b></span>
+      </a>
+      <a class="btn btn--sun btn--sm hdr-btn" href="{{root}}contact/#estimate">Free estimate</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">{{icon:menu}}</button>
+    </div>
+  </div>
+</header>

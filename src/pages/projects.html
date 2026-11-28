@@ -1,0 +1,50 @@
+<!--page {
+  "path": "projects/",
+  "kind": "projects",
+  "crumb": "Projects",
+  "priority": "0.9",
+  "title": "Construction Projects in Sonipat | Vidya Projects",
+  "description": "Completed and ongoing construction projects by Vidya Projects Pvt. Ltd. in Sonipat: homes, builder floors, commercial buildings, factories and roads.",
+  "ogHeadline": "Our projects across <em>Sonipat</em>",
+  "ogKicker": "Completed & ongoing work"
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    {{crumbs}}
+    <div class="ph-grid">
+      <div>
+        <p class="eyebrow">Our work</p>
+        <h1>Construction projects in Sonipat</h1>
+        <p class="lead">Homes, builder floors, commercial buildings, factories, warehouses and roads: completed and ongoing projects by Vidya Projects across Sonipat district. Open any project for its scope, size and progress.</p>
+        <div class="btn-row">
+          <a class="btn btn--sun btn--lg" href="{{root}}contact/#estimate">Start your project {{icon:arrow}}</a>
+          <a class="btn btn--ghost btn--lg" href="{{wamsg:Hi Vidya Projects! Please share photos of your recent projects in Sonipat.}}" target="_blank" rel="noopener" data-track="whatsapp">{{icon:wa}} Ask for site photos</a>
+        </div>
+      </div>
+      <div class="ph-art hue-3"><img src="{{root}}assets/img/art/industrial.svg" alt="Illustration of an industrial shed and office block, one of the project types Vidya Projects builds" width="400" height="300" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="grid-title">
+  <div class="wrap">
+    <h2 id="grid-title" class="sr-only">All projects</h2>
+    {{project-filters}}
+    <div class="proj-grid" data-filterable>
+      {{projects-grid}}
+    </div>
+    <p class="no-match">No projects match these filters yet. <a href="{{wa}}" target="_blank" rel="noopener">Ask us on WhatsApp</a> about similar work.</p>
+  </div>
+</section>
+
+<section class="section section--sky section--tight" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Every project, the same care</p>
+      <h2 id="how-title">How we deliver</h2>
+    </div>
+    {{part:process}}
+  </div>
+</section>
+
+{{cta}}

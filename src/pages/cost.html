@@ -1,0 +1,137 @@
+<!--page {
+  "path": "construction-cost-sonipat/",
+  "kind": "cost",
+  "crumb": "Construction cost estimator",
+  "priority": "0.9",
+  "title": "Construction Cost in Sonipat 2026 | Cost Estimator",
+  "description": "Estimate your house construction cost in Sonipat. Per sq ft rates for basic, standard and premium finishes, floors, stilt and basement. Free, instant.",
+  "ogHeadline": "Construction cost in <em>Sonipat</em>: estimate yours",
+  "ogKicker": "Free cost estimator",
+  "waText": "Hi Vidya Projects! I'd like an exact construction quote for my plot in Sonipat.",
+  "faqTitle": "Construction cost questions",
+  "faq": [
+    ["What is the construction cost per sq ft in Sonipat in 2026?", "Indicative rates for {{rates-updated}} are {{rate-basic}} per sq ft for basic finishes, {{rate-standard}} for standard finishes and {{rate-premium}} for premium finishes, for construction of the covered area. The exact rate depends on design, soil, number of floors and the specification you choose."],
+    ["What is the cost to build a 100 sq yd house in Sonipat?", "A 100 sq yd (900 sq ft) plot typically has about 650 to 750 sq ft of covered area per floor. At standard rates, ground plus two floors comes to roughly 2,000 to 2,250 sq ft, or about {{example-100}} for construction. Use the estimator above with your own numbers."],
+    ["Does the estimate include the cost of land, approvals or interiors?", "No. The estimator covers construction of the building. Land, authority fees for approvals, furniture, modular kitchen, wardrobes, air-conditioning and solar systems are separate and quoted as you need them."],
+    ["Why do construction rates differ so much between builders?", "Mostly because of what is included: brands of cement and steel, tile and fitting budgets, wall thickness, waterproofing, electrical points and the finishing standard. Always compare itemised estimates against the same specification, not just the per sq ft rate."],
+    ["How do I get an exact quote?", "Send us your plot size, location and the number of floors, or the drawings if you have them. After a site visit we prepare an itemised estimate with a stage-wise payment schedule."]
+  ]
+} -->
+<section class="page-hero">
+  <div class="wrap">
+    {{crumbs}}
+    <div class="ph-grid">
+      <div>
+        <p class="eyebrow">Free tool</p>
+        <h1>Construction cost estimator for Sonipat</h1>
+        <p class="lead">How much will it cost to build your house or building in Sonipat? Set your covered area, floors and finish level to get an instant range, then send it to us on WhatsApp for an exact, itemised quote.</p>
+        <ul class="ph-points"><li>{{icon:check}}Instant estimate</li><li>{{icon:check}}{{rates-updated}} rates</li><li>{{icon:check}}No sign-up</li></ul>
+      </div>
+      <div class="ph-art hue-1"><img src="{{root}}assets/img/art/residential.svg" alt="Illustration of a house, used for the Sonipat construction cost estimator" width="400" height="300" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="tool-title">
+  <div class="wrap">
+    <h2 id="tool-title" class="sr-only">Estimate your construction cost</h2>
+    {{cost-config}}
+    <div class="est" data-estimator>
+      <form class="est-form" onsubmit="return false">
+        <div class="est-step">
+          <p class="est-label"><span>1</span>Covered area per floor
+            <span class="unit-toggle" role="group" aria-label="Unit"><button type="button" data-unit="sqft" aria-pressed="true">sq ft</button><button type="button" data-unit="sqyd" aria-pressed="false">sq yd</button></span></p>
+          <div class="range-row">
+            <input type="range" id="est-area" min="400" max="6000" step="50" value="1350" aria-label="Covered area per floor in square feet">
+            <output class="range-out" id="est-area-out" for="est-area">1,350 sq ft</output>
+          </div>
+          <p class="fine">Tip: on a 200 sq yd (1,800 sq ft) plot, covered area per floor is usually about 1,250 to 1,450 sq ft.</p>
+        </div>
+        <div class="est-step">
+          <p class="est-label"><span>2</span>Number of floors</p>
+          <div class="seg">
+            <label><input type="radio" name="floors" value="1"><span>Ground<small>1 floor</small></span></label>
+            <label><input type="radio" name="floors" value="2"><span>G + 1<small>2 floors</small></span></label>
+            <label><input type="radio" name="floors" value="3" checked><span>G + 2<small>3 floors</small></span></label>
+            <label><input type="radio" name="floors" value="4"><span>G + 3<small>4 floors</small></span></label>
+            <label><input type="radio" name="floors" value="5"><span>G + 4<small>5 floors</small></span></label>
+          </div>
+        </div>
+        <div class="est-step">
+          <p class="est-label"><span>3</span>Finish level</p>
+          <div class="seg seg--pkg">
+            <label><input type="radio" name="pkg" value="basic"><span>Basic<small>{{rate-basic}} /sq ft</small></span></label>
+            <label><input type="radio" name="pkg" value="standard" checked><span>Standard<small>{{rate-standard}} /sq ft</small></span></label>
+            <label><input type="radio" name="pkg" value="premium"><span>Premium<small>{{rate-premium}} /sq ft</small></span></label>
+          </div>
+        </div>
+        <div class="est-step">
+          <p class="est-label"><span>4</span>Extras</p>
+          <div class="checks">
+            <label><input type="checkbox" id="est-stilt">Stilt parking on the ground floor<small>lower rate</small></label>
+            <label><input type="checkbox" id="est-base">Basement (one level)<small>extra cost</small></label>
+          </div>
+        </div>
+      </form>
+      <div class="est-result">
+        <div class="est-card" aria-live="polite">
+          <p class="est-k">Estimated construction cost</p>
+          <p class="est-total" id="est-total">&nbsp;</p>
+          <p class="est-sub" id="est-sub">&nbsp;</p>
+          <dl class="est-lines" id="est-lines"></dl>
+          <div class="est-split">
+            <p>Typical stage-wise payments</p>
+            <div class="split-bar" id="split-bar"></div>
+            <div class="split-legend" id="split-legend"></div>
+          </div>
+          <a class="btn btn--sun btn--lg btn--block" id="est-wa" href="{{wa}}" target="_blank" rel="noopener">{{icon:wa}} Get an exact quote on WhatsApp</a>
+          <p class="fine">Indicative {{rates-updated}} market ranges for construction of the covered area only. Excludes land, approval fees, interiors and furniture. Your exact quote depends on design, soil and specifications.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sky" aria-labelledby="pkg-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Finish levels</p>
+      <h2 id="pkg-title">Basic, standard or premium: what's the difference?</h2>
+      <p>The structure is built to the same structural design in every package. What changes is the finish: tiles, fittings, doors, windows, paint and the front elevation.</p>
+    </div>
+    <div class="table-wrap rv">
+      <table class="pkg-table">
+        <thead><tr><th scope="col"></th><th scope="col">Basic</th><th scope="col">Standard</th><th scope="col">Premium</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Indicative rate</th><td>{{rate-basic}} /sq ft</td><td>{{rate-standard}} /sq ft</td><td>{{rate-premium}} /sq ft</td></tr>
+          <tr><th scope="row">Flooring</th><td>Vitrified tiles</td><td>Large-format vitrified tiles</td><td>Premium tiles, marble or granite</td></tr>
+          <tr><th scope="row">Bathrooms</th><td>Standard sanitaryware &amp; fittings</td><td>Branded sanitaryware &amp; fittings</td><td>Premium brands, concealed fittings</td></tr>
+          <tr><th scope="row">Doors &amp; windows</th><td>Flush doors, aluminium windows</td><td>Better doors, UPVC or aluminium windows</td><td>Designer doors, premium window systems</td></tr>
+          <tr><th scope="row">Electrical</th><td>Standard switches &amp; wiring</td><td>Branded modular switches &amp; wiring</td><td>Premium modular switches, more points</td></tr>
+          <tr><th scope="row">Elevation &amp; paint</th><td>Simple front, emulsion paint</td><td>Designed front, premium emulsion</td><td>Designer elevation, cladding, texture finishes</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fine" style="text-align:center;margin-top:14px">Exact brands and items are agreed in writing in your specification before work starts.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="fac-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">What affects the cost</p>
+      <h2 id="fac-title">Six things that change your construction cost</h2>
+    </div>
+    <div class="factor-grid">
+      <article class="type-card rv"><span class="ic-tile">{{icon:compass}}</span><h3>Design &amp; layout</h3><p>Cantilevers, large spans, double heights and many corners need more steel, concrete and labour.</p></article>
+      <article class="type-card rv" style="--d:.06s"><span class="ic-tile">{{icon:layers}}</span><h3>Soil &amp; foundation</h3><p>Filled or weak soil and a high water table can need deeper or raft foundations.</p></article>
+      <article class="type-card rv" style="--d:.12s"><span class="ic-tile">{{icon:building}}</span><h3>Number of floors</h3><p>More floors spread foundation cost but add columns, stairs and possibly a lift.</p></article>
+      <article class="type-card rv"><span class="ic-tile">{{icon:spark}}</span><h3>Finishes &amp; fittings</h3><p>Tiles, sanitaryware, doors, windows and elevation can swing the rate by hundreds per sq ft.</p></article>
+      <article class="type-card rv" style="--d:.06s"><span class="ic-tile">{{icon:rupee}}</span><h3>Steel &amp; cement prices</h3><p>Material prices move with the market. Your estimate is valid for an agreed period.</p></article>
+      <article class="type-card rv" style="--d:.12s"><span class="ic-tile">{{icon:truck}}</span><h3>Site access</h3><p>Narrow lanes, neighbouring buildings and basements make work slower and costlier.</p></article>
+    </div>
+  </div>
+</section>
+
+{{faq}}
+{{cta}}

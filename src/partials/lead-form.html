@@ -1,0 +1,29 @@
+<form class="lead-form" data-wa-form data-endpoint="{{form-endpoint}}" data-wa="{{wanum}}" novalidate>
+  <div class="lf-head">
+    <p class="lf-k">{{icon:calc}} Free estimate</p>
+    <p class="lf-sub">Takes 30 seconds. We reply on WhatsApp or call you back.</p>
+  </div>
+  <div class="lf-grid">
+    <label class="fld"><span>Your name <i>*</i></span><input name="name" required autocomplete="name" placeholder="e.g. Rajesh Kumar"></label>
+    <label class="fld"><span>Mobile number <i>*</i></span><input name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="10-digit mobile"></label>
+    <label class="fld fld--full"><span>What do you want to build? <i>*</i></span>
+      <select name="type" required>
+        <option value="">Choose one</option>
+        <option>House / kothi</option>
+        <option>Builder floors</option>
+        <option>Commercial building (shop, SCO, office)</option>
+        <option>Factory / shed / warehouse</option>
+        <option>Roads, earthwork or civil works</option>
+        <option>Turnkey project (design to keys)</option>
+        <option>Renovation / extra floor</option>
+        <option>Something else</option>
+      </select>
+    </label>
+    <label class="fld"><span>Plot location</span><input name="location" placeholder="e.g. Sector 15, Sonipat"></label>
+    <label class="fld"><span>Plot size</span><input name="size" placeholder="e.g. 200 sq yd"></label>
+    <label class="fld fld--full"><span>Anything else?</span><textarea name="msg" rows="3" placeholder="Floors, budget, when you want to start..."></textarea></label>
+  </div>
+  <button class="btn btn--sun btn--lg btn--block" type="submit">{{icon:wa}} Send enquiry on WhatsApp</button>
+  <p class="lf-note">{{icon:shield}} Your details go only to Vidya Projects. No spam, ever.</p>
+  <p class="lf-status" role="status" aria-live="polite"></p>
+</form>

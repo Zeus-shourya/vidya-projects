@@ -1,0 +1,59 @@
+{
+  "name": "Vidya Projects Pvt. Ltd.",
+  "short": "Vidya Projects",
+  "legalName": "Vidya Projects Private Limited",
+  "tagline": "Where Tomorrow Shines",
+  "baseUrl": "https://zeus-shourya.github.io/vidya-projects/",
+  "customDomain": "",
+  "lastmod": "2026-11-28",
+  "foundingDate": "2016-01-05",
+  "foundingYear": "2016",
+  "cin": "U74999HR2016PTC057756",
+  "address": {
+    "street": "VCC Farm House, Gali No. 3, near Unique Garden, Murthal Road",
+    "locality": "Sonipat",
+    "region": "Haryana",
+    "postal": "131001",
+    "country": "IN",
+    "label": "Registered office",
+    "mapQuery": "Unique Garden, Murthal Road, Sonipat, Haryana"
+  },
+  "phone": {
+    "label": "95881 93144",
+    "e164": "+919588193144",
+    "wa": "919588193144",
+    "placeholder": false
+  },
+  "email": "",
+  "hours": "",
+  "google": {
+    "url": "https://www.google.com/maps?cid=1716608509337545746",
+    "reviewUrl": "https://www.google.com/maps?cid=1716608509337545746",
+    "rating": "4.6",
+    "reviews": 23
+  },
+  "social": [],
+  "waText": "Hi Vidya Projects! I found you on your website. I'd like to discuss a construction project in Sonipat.",
+  "themeColor": "#2B2E96",
+  "ga4Id": "",
+  "formEndpoint": "",
+  "hideSampleProjects": false,
+  "areas": [
+    ["Sonipat city", "HSVP sectors, colonies, Model Town and the Murthal Road belt"],
+    ["Kundli", "Residential plots, TDI and nearby townships, and the HSIIDC industrial estate on the Delhi border"],
+    ["Rai", "Rai Industrial Area and Rajiv Gandhi Education City along NH-44"],
+    ["Murthal", "Highway-side commercial plots, dhabas, showrooms and farmhouses on GT Road"],
+    ["Barhi", "HSIIDC Barhi industrial estate: sheds, warehouses and factory buildings"],
+    ["Kharkhoda", "IMT Kharkhoda and the villages around it"],
+    ["Gohana", "Houses, shops and institutional buildings in Gohana town and tehsil"],
+    ["Ganaur", "Ganaur town, Bahalgarh and the GT Road villages up to the Panipat border"]
+  ],
+  "costRates": {
+    "basic": [1800, 2000],
+    "standard": [2050, 2350],
+    "premium": [2450, 2850],
+    "basementExtraPct": 35,
+    "stiltFactor": 0.75,
+    "updated": "November 2026"
+  }
+}
