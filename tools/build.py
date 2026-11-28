@@ -225,7 +225,8 @@ def project_filters():
 
 
 def areas_chips():
-    return "".join(f'<li>{icon("pin")}{esc(a)}</li>' for a, _ in site["areas"])
+    return ("".join(f'<li>{icon("pin")}{esc(a)}</li>' for a, _ in site["areas"])
+            + f'<li class="is-india">{icon("spark")}Anywhere in India</li>')
 
 
 def areas_cards():
@@ -233,7 +234,9 @@ def areas_cards():
         f'<article class="area-card rv" style="--d:{i % 4 * 0.06:.2f}s"><span class="ic-tile">{icon("pin")}</span>'
         f'<h3>Construction in {esc(a)}</h3><p>{esc(d)}</p></article>'
         for i, (a, d) in enumerate(site["areas"])
-    )
+    ) + (f'<article class="area-card area-card--india rv"><span class="ic-tile">{icon("spark")}</span>'
+         '<h3>Anywhere in India</h3><p>Homes, commercial buildings, factories and infrastructure in other cities and states. '
+         'Send your location and drawings for a quote.</p></article>')
 
 
 def address_inline():
@@ -397,7 +400,7 @@ def strip_tags(s):
 def area_nodes():
     return ([{"@type": "City", "name": "Sonipat"}]
             + [{"@type": "Place", "name": a + ", Sonipat district, Haryana"} for a, _ in site["areas"][1:]]
-            + [{"@type": "AdministrativeArea", "name": "Sonipat district, Haryana"}])
+            + [{"@type": "AdministrativeArea", "name": "Sonipat district, Haryana"}, {"@type": "Country", "name": "India"}])
 
 
 def business_node():
@@ -408,7 +411,7 @@ def business_node():
         "name": site["name"],
         "legalName": site["legalName"],
         "alternateName": [site["short"], "Vidya Projects Sonipat"],
-        "description": "Vidya Projects Pvt. Ltd. is a construction company in Sonipat, Haryana building houses and builder floors, "
+        "description": "Vidya Projects Pvt. Ltd. is a construction company with its office in Sonipat, Haryana, taking projects across India. It builds houses and builder floors, "
                        "commercial buildings, factories and warehouses, and civil infrastructure such as roads and site development, "
                        "including turnkey construction.",
         "slogan": site["tagline"],
@@ -671,7 +674,8 @@ def site_files(pages):
         f"- Incorporated: {site['foundingDate']} (CIN {site['cin']})",
         f"- {a['label']}: {address_inline()}",
         f"- Google rating: {site['google']['rating']} from {site['google']['reviews']} reviews ({site['google']['url']})",
-        f"- Areas served: {', '.join(x for x, _ in site['areas'])} (Sonipat district, Haryana)",
+        f"- Office in Sonipat, Haryana; takes construction projects across India. Close to home: {', '.join(x for x, _ in site['areas'])} (Sonipat district).",
+        "- Anyone can request a quote (WhatsApp, phone or the website form) for a project anywhere in India.",
     ]
     if not PH_PLACEHOLDER:
         lines.append(f"- Phone / WhatsApp: +91 {PHONE['label']}")

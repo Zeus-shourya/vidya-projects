@@ -356,11 +356,15 @@ code { font-size: .9em; background: var(--sky); padding: .1em .35em; border-radi
 .area-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
 .area-chips li { display: inline-flex; align-items: center; gap: 7px; padding: 10px 16px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-weight: 600; color: var(--ink); box-shadow: var(--shadow-sm); }
 .area-chips .ic { color: var(--red); width: 1em; height: 1em; }
+.area-chips li.is-india { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+.area-chips li.is-india .ic { color: var(--sun); }
 .area-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .area-card { padding: 24px; border-radius: var(--radius); background: #fff; border: 1px solid var(--line); transition: transform .3s var(--ease), box-shadow .3s; }
 .area-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .area-card h3 { margin: 14px 0 6px; font-size: 1rem; }
 .area-card p { margin: 0; font-size: .93rem; }
+.area-card--india { background: linear-gradient(150deg, var(--indigo), var(--blue)); border: 0; color: #DCE4FF; }
+.area-card--india h3 { color: #fff; }
 
 /* ---------- trust ---------- */
 .trust-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px; }

@@ -110,9 +110,9 @@
       }
       var d = {};
       $$("input, select, textarea", form).forEach(function (f) { d[f.name] = f.value.trim(); });
-      var lines = ["Hi Vidya Projects! I'd like a free construction estimate.", "",
+      var lines = ["Hi Vidya Projects! I'd like a quote for my construction project.", "",
         "Name: " + d.name, "Mobile: " + d.phone, "Project: " + d.type];
-      if (d.location) lines.push("Plot location: " + d.location);
+      if (d.location) lines.push("Location: " + d.location);
       if (d.size) lines.push("Plot size: " + d.size);
       if (d.msg) lines.push("Details: " + d.msg);
       lines.push("", "(Sent from " + location.href.split("#")[0] + ")");
